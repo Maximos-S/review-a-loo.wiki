@@ -24,6 +24,7 @@ Everybody wants it. Everybody needs it. It's finally here! The app to review bat
 * Postgres Database
 * SQLAlchemy / Alembic
 * Yelp Fusion API
+* AWS S3 Storage
 
 ## DATABASE TABLES
 ### USERS

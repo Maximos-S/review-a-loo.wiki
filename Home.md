@@ -32,3 +32,22 @@ Everybody wants it. Everybody needs it. It's finally here! The app to review bat
 * email (string, not null, unique)
 * hashed_password (string, not null)
 
+### REVIEWS
+* id (integer, primary key)
+* content (string, not null)
+* userId (integer, foreign key)
+* image (string, nullable)
+
+### BUSINESSES
+* id(integer, primary key)
+* yelpId (integer, not null, unique)
+* name (string, not null)
+* imageUrl (string, nullable)
+* category (string, nullable)
+* latitude (numeric, not null)
+* longitude (numeric, not null)
+* address1 (string, not null)
+* city (string, not null)
+* phone (string, nullable)
+* displayAddress (string, not null)
+* yelpUrl (string, nullable)

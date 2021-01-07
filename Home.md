@@ -35,6 +35,7 @@ Everybody wants it. Everybody needs it. It's finally here! The app to review bat
 
 ### REVIEWS
 * id (integer, primary key)
+* stars(integer, not null)
 * businessId(integer, foreign key)
 * content (string, not null)
 * userId (integer, foreign key)

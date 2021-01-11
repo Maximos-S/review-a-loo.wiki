@@ -6,7 +6,7 @@ Everybody wants it. Everybody needs it. It's finally here! The app to review bat
 * Search Restrooms by Location
 * Map Display for Nearby Restrooms
 * Business Profile Page
-* Add/Edit Reviews
+* Add/Edit/Delete Reviews
 
 ## BONUS STRETCH GOALS
 * Upvote Reviews
